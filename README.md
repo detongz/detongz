@@ -1,13 +1,13 @@
 Hi, dear visitor 👋
 
 # About me
-- I do tech writing. ✍🏻
-- UnitedStack -> ByteDance-> ThinkingData -> Treelab as backend engineer. 👷🏻‍♂️🔧
-- Working for IntSig as Prompt Engineer & Go backend engineer. 
-- DataFunTalk live host and volunteered editor, Apache Seatunnel/DolphinScheduler volunteered editor. ❤️
+- 字符串拼接工 👉 https://www.xiaohongshu.com/user/profile/5f51c10d000000000101c2bb
+- 创业中/独立开发中，26年1月是还没跑通日入一刀
 
 
-# Aboud my edited articals
+# 更早的时候对分布式云原生数据库非常着迷
+
+也陪跑了好多hackathon，期待以后拿奖。
 
 [Apache Open-source Projects in Modern Data Stacks(EN)](https://medium.com/dev-genius/apache-open-source-projects-in-modern-data-stacks-562329260fc), [现代数据堆栈下的 Apache 项目(ZH)](https://mp.weixin.qq.com/s/1S8QL2PFAtFOWL5RG-LLnA)
 
