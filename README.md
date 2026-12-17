@@ -8,9 +8,13 @@ Building production AI visual workflows, multi-agent runtimes, and high-throughp
 
 ## Focus Areas & Featured Work
 
-### 1. AI Generation Pipelines & Evaluation · AI 生成工作流与评测工程
-- **[`comfy-eval-bench`](https://github.com/detongz/comfy-eval-bench)** — ComfyUI `EvalMetadataLogger` custom node, fixed-seed headless batch matrix runner, and self-contained HTML pairwise blind-review board for LoRA & ControlNet regression testing (pure Python 3.8+ stdlib, with zero-GPU `--mock` mode).
-- **[`infinite-canvas`](https://github.com/detongz/infinite-canvas)** — Infinite canvas frontend for AI storyboard and video generation workflows.
+### 1. AI Generation Pipeline Triad · AI 生成管线三件套
+End-to-end visual generation stack: **`infinite-canvas` (Storyboard UI)** -> **`comfy-gpu-worker` (VRAM-Affinity GPU Scheduler)** -> **`comfy-eval-bench` (Fixed-Seed Eval & Blind Review)**.
+
+1. **[`infinite-canvas`](https://github.com/detongz/infinite-canvas)** — Visual AI storyboard & video generation workspace (React / TypeScript).
+2. **[`comfy-gpu-worker`](https://github.com/detongz/comfy-gpu-worker)** — VRAM-affinity & O(1) LRU LoRA multi-worker GPU scheduler for ComfyUI with idempotency, cooperative cancellation, circuit breakers, and zero-dependency Prometheus `/metrics` (Go 1.20 stdlib).
+3. **[`comfy-eval-bench`](https://github.com/detongz/comfy-eval-bench)** — ComfyUI `EvalMetadataLogger` node, fixed-seed batch matrix runner & self-contained blind A/B HTML review board for LoRA & ControlNet regression testing (Python 3.8+ stdlib).
+
 - **Hands-on Diffusion Engineering**: Character LoRA training on NVIDIA H200, dual-character dual-LoRA ComfyUI workflows with decoupled Model/CLIP weights and regional mask isolation, fixed-seed OpenPose vs Depth ControlNet evaluation, and review-checkpoint storyboard production pipelines.
 
 ### 2. AI Agent Runtime & LLM Infrastructure · Agent 运行时与模型网关
