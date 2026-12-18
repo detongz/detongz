@@ -6,6 +6,18 @@ Building production AI visual workflows, multi-agent runtimes, and high-throughp
 
 ---
 
+## Live AIGC Pipeline Showcase
+
+Real multi-reference dual-character locking (`Qwen-Image 2.1` int8, `15.4–32.1s/frame`, `18,920–21,560 MiB` peak VRAM), iterative Round 1 -> Round 2 visual QA (`FLIP_DUO_INPLACE` pose lock), and `Wan 2.2 I2V` continuous motion comparison — documented in **[`comfy-eval-bench` Case Study](https://github.com/detongz/comfy-eval-bench/blob/main/docs/case-study-multi-ref-and-wan22.md)**.
+
+| Canonical Dual-Character 120 BPM Loop | 2-Beat Pose-Locked Sway vs. `Wan 2.2 I2V` (5s) |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/detongz/comfy-eval-bench/main/docs/showcase/ai-mascot-sway/duo-canonical-sway.gif" alt="Dual-character canonical 120 BPM sway loop" width="240" /> | <img src="https://raw.githubusercontent.com/detongz/comfy-eval-bench/main/docs/showcase/ai-mascot-sway/wan22-i2v-comparison.jpg" alt="2-beat sway vs Wan 2.2 I2V 5-second comparison" width="460" /> |
+
+<sub>Showcase character designs © ZipZipPipe, CC BY-NC-SA 4.0 non-commercial.</sub>
+
+---
+
 ## Focus Areas & Featured Work
 
 ### 1. AI Generation Pipeline Triad · AI 生成管线三件套
@@ -15,7 +27,7 @@ End-to-end visual generation stack: **`infinite-canvas` (Storyboard UI)** -> **`
 2. **[`comfy-gpu-worker`](https://github.com/detongz/comfy-gpu-worker)** — VRAM-affinity & O(1) LRU LoRA multi-worker GPU scheduler for ComfyUI with idempotency, cooperative cancellation, circuit breakers, and zero-dependency Prometheus `/metrics` (Go 1.20 stdlib).
 3. **[`comfy-eval-bench`](https://github.com/detongz/comfy-eval-bench)** — ComfyUI `EvalMetadataLogger` node, fixed-seed batch matrix runner & self-contained blind A/B HTML review board for LoRA & ControlNet regression testing (Python 3.8+ stdlib).
 
-- **Hands-on Diffusion Engineering**: Character LoRA training on NVIDIA H200, dual-character dual-LoRA ComfyUI workflows with decoupled Model/CLIP weights and regional mask isolation, fixed-seed OpenPose vs Depth ControlNet evaluation, and review-checkpoint storyboard production pipelines.
+- **Hands-on Diffusion Engineering**: Character LoRA training on datacenter NVIDIA GPUs, dual-character dual-LoRA ComfyUI workflows with decoupled Model/CLIP weights and regional mask isolation, fixed-seed OpenPose vs Depth ControlNet evaluation, and review-checkpoint storyboard production pipelines.
 
 ### 2. AI Agent Runtime & LLM Infrastructure · Agent 运行时与模型网关
 - **[`llm-gateway-429-bench`](https://github.com/detongz/llm-gateway-429-bench)** — Zero-dependency CLI to verify LLM gateway TTFT, SSE streaming, HTTP 429 failover behavior, and multi-model agent configurations.
