@@ -1,21 +1,37 @@
 # Hi, I'm Detong Zhang (`detongz`)
 
-**AI Generation Pipeline & Agent Runtime Engineer** · Based in **Shenzhen, China**
+**10 yrs Engineering · AI FDE** | **Enterprise Knowledge Base · Multi-Model AI Gateway (HopBase) · AIGC Video Workflows**  
+Based in **Shenzhen, China** · Full-stack Go · Python · TypeScript/React
 
-Building production AI visual workflows, multi-agent runtimes, and high-throughput backend systems (~10 years of engineering experience across Go, Python, and TypeScript/React).
+I build and ship AI systems directly into production workflows—no waiting on long roadmaps, closed-loop from data plumbing to eval and cost reconciliation.
 
 ---
 
-## Focus Areas & Featured Work
+## What I Work On · 核心落地方向
 
-### 1. AI Generation Pipeline Triad · AI 生成管线三件套
-End-to-end visual generation stack: **`infinite-canvas` (Storyboard UI)** -> **`comfy-gpu-worker` (VRAM-Affinity GPU Scheduler)** -> **`comfy-eval-bench` (Fixed-Seed Eval & Blind Review)**.
+### 1. Enterprise Knowledge Base & AI Assistants · 企业知识库与 AI 助手落地
+- Turn messy product/support/ops docs into layered knowledge bases with grounded citations, anti-hallucination guardrails, and fixed regression question sets.
+- Build reusable MCP servers and Agent Skills ([`dsh-client-ui-obsidian-memory`](https://github.com/detongz/dsh-client-ui-obsidian-memory), [`oh-my-dsh-weixin-connector`](https://github.com/detongz/oh-my-dsh-weixin-connector), [`convert-markdown-to-docx-or-pdf-agent-skill`](https://github.com/detongz/convert-markdown-to-docx-or-pdf-agent-skill)).
+- *Anonymized production practice*: 673-page legacy site migration with mainstream search indexing and a fixed 12-question AI-search citation & wording regression loop.
+
+### 2. Multi-Model AI Gateway (HopBase) & Open-Source Tools · 多模型中转与开源工具
+> *Disclosure: I collaborate with HopBase on developer growth and open-source ecosystem tooling. Links with `inv=` below are partner referral links (same pricing for users; I may earn a commission). Free model-access checks cost nothing; minimum single top-up is $10 ($10.67 card preview incl. fee—check your console).*
+
+- **[`video-api-cost-calculator`](https://github.com/detongz/video-api-cost-calculator)** ([Live Web Tool](https://detongz.github.io/video-api-cost-calculator/?utm_source=github&utm_medium=profile&utm_content=readme_calc)) — Token-vs-second video API cost calculator (Seedance, Kling, Wan, MiniMax) with verified Python/cURL snippets.
+- **[`video-api-arena`](https://github.com/detongz/video-api-arena)** ([Live Web Tool](https://detongz.github.io/video-api-arena/?utm_source=github&utm_medium=profile&utm_content=readme_arena)) — Blind side-by-side BYOK video API comparison & pricing reference.
+- **[`llm-gateway-429-bench`](https://github.com/detongz/llm-gateway-429-bench)** — Zero-dependency CLI to test TTFT, SSE streaming, and HTTP 429 failover across OpenAI/Anthropic-compatible gateways.
+- **[`hopbase-api-skill`](https://github.com/detongz/hopbase-api-skill)** — Reusable Agent Skill & free key/model-access verification script for coding agents.
+- **Open-Source Ecosystem**: Merged PRs across desktop clients and AI directories, including **[`ThinkInAIXYZ/deepchat#2719`](https://github.com/ThinkInAIXYZ/deepchat/pull/2719)** (6.4k★ native HopBase provider preset), `TensorBlock/awesome-mcp-servers`, `0xsline/awesome-deepseek-harness`, and `Comfy-Org/ComfyUI-Manager`.
+- **Direct Sign-In**: [HopBase Console (partner link)](https://api.hop-base.com/login?inv=d8cb8ays&utm_source=github&utm_medium=profile&utm_content=detongz_readme) · [Standard sign-in (no code)](https://api.hop-base.com/login)
+
+### 3. AIGC Video Workflows · AIGC 视频工作流与生成管线
+From storyboard script -> model selection -> retry & per-keeper-clip billing math -> multi-language output review, built on the **`infinite-canvas` -> `comfy-gpu-worker` -> `comfy-eval-bench`** triad:
 
 1. **[`infinite-canvas`](https://github.com/detongz/infinite-canvas)**: Visual AI storyboard & video generation workspace (React / TypeScript).
-2. **[`comfy-gpu-worker`](https://github.com/detongz/comfy-gpu-worker)**: VRAM-affinity & O(1) LRU LoRA multi-worker GPU scheduler for ComfyUI with idempotency, cooperative cancellation, circuit breakers, and zero-dependency Prometheus `/metrics` (Go 1.20 stdlib).
-3. **[`comfy-eval-bench`](https://github.com/detongz/comfy-eval-bench)**: ComfyUI `EvalMetadataLogger` node, fixed-seed batch matrix runner & self-contained blind A/B HTML review board for LoRA & ControlNet regression testing (Python 3.8+ stdlib).
+2. **[`comfy-gpu-worker`](https://github.com/detongz/comfy-gpu-worker)**: VRAM-affinity & O(1) LRU LoRA multi-worker GPU scheduler for ComfyUI with idempotency, cancellation, circuit breakers, and Prometheus `/metrics` (Go stdlib).
+3. **[`comfy-eval-bench`](https://github.com/detongz/comfy-eval-bench)**: ComfyUI `EvalMetadataLogger` node, fixed-seed batch matrix runner & blind A/B HTML review board (Python 3.8+ stdlib).
 
-- **Hands-on Diffusion Engineering**: Character LoRA training on datacenter NVIDIA GPUs, dual-character dual-LoRA ComfyUI workflows with decoupled Model/CLIP weights and regional mask isolation, fixed-seed OpenPose vs Depth ControlNet evaluation, and review-checkpoint storyboard production pipelines.
+- **Hands-on Video Cost & Diffusion Engineering**: Per-usable-clip cost modeling (including completed-but-rejected takes and retry rules for Seedance / Kling / Wan), Character LoRA training, dual-LoRA mask isolation, and fixed-seed OpenPose vs Depth ControlNet evaluation.
 
 #### Architecture & Tooling Previews
 
@@ -33,20 +49,10 @@ End-to-end visual generation stack: **`infinite-canvas` (Storyboard UI)** -> **`
 
 <sub>Rendered from `python3 -m comfy_eval_bench run --mock` + `board` (zero-GPU synthetic `--mock` UI preview; no live GPU benchmark claims).</sub>
 
-### 2. AI Agent Runtime & LLM Infrastructure · Agent 运行时与模型网关
-- **[`llm-gateway-429-bench`](https://github.com/detongz/llm-gateway-429-bench)** — Zero-dependency CLI to verify LLM gateway TTFT, SSE streaming, HTTP 429 failover behavior, and multi-model agent configurations.
-- **[`convert-markdown-to-docx-or-pdf-agent-skill`](https://github.com/detongz/convert-markdown-to-docx-or-pdf-agent-skill)** — Reusable Agent Skill for document conversion pipelines.
-- **MCP & Agent Ecosystem**: Production model gateways (One API / New API routing, metering, quotas, and call-chain tracing), asynchronous task lifecycles (timeouts, cancellation, retries, idempotency), Langfuse regression evaluation, and MCP / Skills tooling ([`dsh-client-ui-obsidian-memory`](https://github.com/detongz/dsh-client-ui-obsidian-memory), [`oh-my-dsh-weixin-connector`](https://github.com/detongz/oh-my-dsh-weixin-connector)).
-
-### 3. Live Web Products · 在线独立产品
-- **[MySkills](https://myskills.info)** — Curated AI Skills & productivity tools directory (including document & workflow utilities).
-- **[ProGeoFDE](https://progeofde.tech)** — Independent technical tools & resource directory.
-
-### 4. Core Stack & Location
-- **Languages & Frameworks**: Go · Python · TypeScript / React
-- **AI & Generation**: ComfyUI · Diffusion / LoRA / ControlNet · vLLM · Agent Runtimes & MCP/Skills · Langfuse
-- **Infrastructure**: Docker · Kubernetes · PostgreSQL / MySQL / Redis · High-Throughput Gateways & Distributed Log Pipelines
-- **Location**: Shenzhen, China · Contact: [detongchang@gmail.com](mailto:detongchang@gmail.com)
+### Live Web Directories & Contact
+- **[MySkills](https://myskills.info)** · **[ProGeoFDE](https://progeofde.tech)** — Independent AI Skills & technical resource directories
+- **Core Stack**: Go · Python · TypeScript/React · ComfyUI/Diffusion/LoRA · vLLM · MCP/Skills · Docker/K8s · PostgreSQL/Redis
+- **Collaboration**: Best started with one concrete bottleneck (small pilot + verifiable acceptance). Shenzhen, China · [detongchang@gmail.com](mailto:detongchang@gmail.com)
 
 ---
 
